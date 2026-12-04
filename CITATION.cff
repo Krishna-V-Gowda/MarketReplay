@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use MarketReplay in research or teaching, please cite it as below."
+title: "MarketReplay"
+type: software
+version: "0.1.1"
+date-released: 2026-09-03
+license: MIT
+authors:
+  - family-names: Gowda
+    given-names: Krishna V.
+    orcid: "https://orcid.org/0009-0006-8712-2183"
+    affiliation: "Vidyashilp University"
+repository-code: "https://github.com/Krishna-V-Gowda/MarketReplay"
+abstract: "A C++20 replay engine for a bounded subset of NASDAQ TotalView-ITCH, verified against an independent Python oracle with differential scenarios and malformed-input corruptions."
+keywords:
+  - "market data"
+  - "order book"
+  - "NASDAQ ITCH"
+  - "differential testing"
+  - "C++20"
